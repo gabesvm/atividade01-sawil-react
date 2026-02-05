@@ -1,16 +1,103 @@
-# React + Vite
+# Atividade 01 – Sawil Contabilidade (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Descrição do Projeto (Português)
 
-Currently, two official plugins are available:
+Este projeto foi desenvolvido como parte da **Atividade 01** da disciplina do curso de **Análise e Desenvolvimento de Sistemas**, com o objetivo de aplicar conceitos básicos de **JavaScript e React** em um contexto real de empresa.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+A empresa escolhida para contextualização do projeto foi a **Sawil Contabilidade**, onde as funcionalidades simulam operações comuns do dia a dia financeiro.
 
-## React Compiler
+O sistema foi desenvolvido utilizando **React + Vite**, com componentes organizados e interface simples e funcional.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧩 Funcionalidades Implementadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+O projeto contempla **três funções principais**, conforme solicitado no enunciado da atividade:
+
+### 1️⃣ Conversão de Moeda
+Permite converter um valor informado em reais para outra moeda, utilizando uma taxa de câmbio informada pelo usuário.
+
+### 2️⃣ Verificação de Limite de Operação
+Recebe uma lista de transações diárias e verifica se o **limite diário de operações** foi atingido ou ultrapassado.
+
+### 3️⃣ Controle Financeiro da Empresa
+Calcula o saldo financeiro da empresa com base no total de **entradas** e **saídas**, informando se o saldo é positivo ou negativo.
+
+---
+
+## 🏗️ Tecnologias Utilizadas
+
+- React
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+
+---
+
+## 📂 Estrutura do Projeto
+
+```bash
+src/
+ ├─ funcoes/
+ │  ├─ funcao1.jsx  # Conversão de Moeda
+ │  ├─ funcao2.jsx  # Limite de Operação
+ │  └─ funcao3.jsx  # Controle Financeiro
+ ├─ App.jsx
+ ├─ App.css
+ └─ main.jsx
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+---
+
+```md
+# Activity 01 – Sawil Contabilidade (React)
+
+## 📌 Project Description (English)
+
+This project was developed as part of **Activity 01** of the **Systems Analysis and Development** course. The objective is to apply basic **JavaScript and React** concepts in a real company context.
+
+The company chosen to contextualize the project was **Sawil Contabilidade**, simulating common financial operations performed daily.
+
+The system was built using **React + Vite**, with organized components and a clean, functional interface.
+
+---
+
+## 🧩 Implemented Features
+
+The project includes **three main functions**, as required by the activity instructions:
+
+### 1️⃣ Currency Conversion
+Converts a value in Brazilian reais to another currency using a user-defined exchange rate.
+
+### 2️⃣ Daily Operation Limit Check
+Receives a list of daily transactions and checks whether the **daily limit** has been reached or exceeded.
+
+### 3️⃣ Company Financial Control
+Calculates the company’s financial balance based on total **income** and **expenses**, indicating whether the balance is positive or negative.
+
+---
+
+## 🏗️ Technologies Used
+
+- React
+- Vite
+- JavaScript
+- HTML5
+- CSS3
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+ ├─ funcoes/
+ │  ├─ funcao1.jsx
+ │  ├─ funcao2.jsx
+ │  └─ funcao3.jsx
+ ├─ App.jsx
+ ├─ App.css
+ └─ main.jsx
