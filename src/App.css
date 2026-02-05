@@ -1,0 +1,76 @@
+/* Página toda */
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #2b2b2b;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Centraliza o conteúdo no meio */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centro vertical */
+  align-items: center; /* centro horizontal */
+  padding: 24px;
+  gap: 16px;
+}
+
+/* “Quadros” bonitos para cada função */
+.card {
+  width: 100%;
+  max-width: 520px;
+  background: #1f1f1f;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+/* Título */
+.container h2 {
+  margin: 0 0 8px 0;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  max-width: 320px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #151515;
+  color: #fff;
+  outline: none;
+  margin-top: 6px;
+}
+
+input:focus {
+  border-color: #7aa7ff;
+}
+
+/* Botões */
+button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #555;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #1a1a1a;
+}
+
+/* Resultado */
+p {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: #191919;
+  border: 1px solid #333;
+  border-radius: 10px;
+}
